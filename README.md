@@ -19,11 +19,11 @@
 
 ## 🙋 About Me
 
-I am a first-year **M.S. student in Computer Science & Technology** at **Xi'an Jiaotong University**. My research centers on **large language models** and **multimodal / omni-modal foundation models**, with a focus on the full **post-training** pipeline.
+I am a second-year **M.S. student in Computer Science & Technology** at **Xi'an Jiaotong University**. My research centers on **large language models** and **multimodal / omni-modal foundation models**, with a focus on the full **post-training** pipeline.
 
-I have interned at **ByteDance Seed**, **TikTok**, and **iFLYTEK**, working on omni-modal (speech) foundation models, large-scale multimodal content understanding, and medical LLMs.
+I have interned at **ByteDance Seed**, **TikTok**, working on omni-modal (speech) foundation models, large-scale multimodal content understanding.
 
-- 🔭 Currently working on the **speech modality of an omni-modal foundation model** @ ByteDance Seed
+- 🔭 Currently working on the **omni-modal foundation model** @ ByteDance Seed
 - 🌱 Interested in unifying perception, reasoning, and generation across modalities — efficiently
 - 💬 Happy to chat about **multimodal LLMs, omni-modal training, and RL post-training**
 - 📫 Feel free to email me for any form of academic cooperation!
@@ -46,9 +46,9 @@ I have interned at **ByteDance Seed**, **TikTok**, and **iFLYTEK**, working on o
 
 - **PhysPRM: A Generative Process Reward Model with Fine-grained Diagnosis for Physics Problem Solving** <br/> ![ACL](https://img.shields.io/badge/ACL_2026-Findings-B31B1B?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/orion-sylvan/PhysPRM)
 
-- **AERO: Autonomous Evolutionary Reasoning Optimization via Endogenous Dual-Loop Feedback** <br/> ![COLM](https://img.shields.io/badge/COLM_2026-Under_Review-6B7280?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mira-ai-lab/AERO)
+- **AERO: Autonomous Evolutionary Reasoning Optimization via Endogenous Dual-Loop Feedback** <br/> ![COLM](https://img.shields.io/badge/COLM_2026-Poster-B31B1B?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mira-ai-lab/AERO)
 
-- **LogicGraph: Benchmarking Multi-Path Logical Reasoning via Neuro-Symbolic Generation and Verification** <br/> ![EMNLP](https://img.shields.io/badge/EMNLP_2026-Under_Review-6B7280?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kkkkarry/LogicGraph)
+- **LogicGraph: Benchmarking Multi-Path Logical Reasoning via Neuro-Symbolic Generation and Verification** <br/> ![EMNLP](https://img.shields.io/badge/EMNLP_2026--Oral-1F4E9B?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kkkkarry/LogicGraph)
 
 ## 💼 Experience
 
@@ -56,7 +56,6 @@ I have interned at **ByteDance Seed**, **TikTok**, and **iFLYTEK**, working on o
 |---|---|---|---|
 | Intern | **ByteDance Seed** | 2026.02 – Present | Omni-modal foundation models (speech) |
 | Intern | **TikTok, ByteDance** | 2025.02 – 2025.09 | Multimodal content understanding |
-| Algorithm Intern | **iFLYTEK** | 2024.10 – 2025.01 | Medical LLM (SFT + DPO) · national invention patent |
 
 ## 🛠️ Tech Stack
 
