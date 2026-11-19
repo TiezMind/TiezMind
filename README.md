@@ -41,6 +41,11 @@ I have interned at **ByteDance Seed**, **TikTok**, working on omni-modal (speech
 - <sup>⭐</sup> **AGT<sup>AO</sup>: Robust and Stabilized LLM Unlearning via Adversarial Gating Training with Adaptive Orthogonality** <br/> ![ACL](https://img.shields.io/badge/ACL_2026-Findings-B31B1B?style=flat-square) &nbsp; [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.01703) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TiezMind/AGT-unlearning)
 
 - <sup>⭐</sup> **Visual-OPSD: Cross-Modal On-Policy Self-Distillation for Efficient Unified Multimodal Reasoning** <br/> ![Review](https://img.shields.io/badge/Under_Review-6B7280?style=flat-square) &nbsp; [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.18974) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TiezMind/Visual-OPSD)
+  
+- <sup>⭐</sup> **Look Closer, Look Back, or Wait for Agentic Streaming Video Understanding** <br/> ![Review](https://img.shields.io/badge/Under_Review-6B7280?style=flat-square) &nbsp; [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.24267) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TiezMind/ActiveForager)
+  
+- <sup>⭐</sup> **Do Thinking VLMs Need to Keep Looking at Long Videos? Write It Down, Then Look Away** <br/> ![Review](https://img.shields.io/badge/Under_Review-6B7280?style=flat-square) &nbsp; [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.24259) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TiezMind/LookAway)
+
 
 - <sup>⭐</sup> **EMDFNet: Efficient Multi-scale and Diverse Feature Network for Traffic Sign Detection** <br/> ![ICANN](https://img.shields.io/badge/ICANN_2024-Oral-1F4E9B?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TiezMind/EMDFNet)
 
@@ -48,7 +53,7 @@ I have interned at **ByteDance Seed**, **TikTok**, working on omni-modal (speech
 
 - **AERO: Autonomous Evolutionary Reasoning Optimization via Endogenous Dual-Loop Feedback** <br/> ![COLM](https://img.shields.io/badge/COLM_2026-Poster-B31B1B?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mira-ai-lab/AERO)
 
-- **LogicGraph: Benchmarking Multi-Path Logical Reasoning via Neuro-Symbolic Generation and Verification** <br/> ![EMNLP](https://img.shields.io/badge/EMNLP_2026--Oral-1F4E9B?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kkkkarry/LogicGraph)
+- **LogicGraph: Benchmarking Multi-Path Logical Reasoning via Neuro-Symbolic Generation and Verification** <br/> ![EMNLP](https://img.shields.io/badge/EMNLP_2026-Oral-1F4E9B?style=flat-square) &nbsp; [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kkkkarry/LogicGraph)
 
 ## 💼 Experience
 
